@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets and connection strings
+.env
+.env.*
+!.env.example
+
+# Local database files and dumps
+/data/
+mongo-data/
+dump/
+*.bson
+*.archive
+
+# Files created while practising
+scratch/
+*.log
+*.tmp
+
+# Offline study page (large, kept outside the repository)
+MongoDB interview problems offline*.html
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+pymongo>=4.13   # MongoDB driver; 4.13 or later for the async client in problem 72
